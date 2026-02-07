@@ -1,0 +1,8 @@
+/* App Component Styles */
+.app {
+  min-height: 100vh;
+}
+
+.main-content {
+  min-height: calc(100vh - 80px);
+}
