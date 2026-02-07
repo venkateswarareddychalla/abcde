@@ -3,7 +3,7 @@ import axios from "axios";
 
 export const AppContext = createContext();
 
-const API_URL = "http://localhost:3000";
+const API_URL = "https://abcde-backend-1b8g.onrender.com";
 
 export const AppContextProvider = ({ children }) => {
     const [user, setUser] = useState(null);
